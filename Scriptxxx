@@ -1,0 +1,208 @@
+local ScreenGui = Instance.new("ScreenGui")
+local ImageButton = Instance.new("ImageButton")
+local UICorner = Instance.new("UICorner")
+
+ScreenGui.Parent = game.CoreGui
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+ImageButton.Parent = ScreenGui
+ImageButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+ImageButton.BorderSizePixel = 0
+ImageButton.Position = UDim2.new(0.10615778, 0, 0.16217947, 0)
+ImageButton.Size = UDim2.new(0, 40, 0, 40)
+ImageButton.Draggable = true
+ImageButton.Image = "http://www.roblox.com/asset/?id=83109821876237 "
+
+UICorner.CornerRadius = UDim.new(1, 10) 
+UICorner.Parent = ImageButton
+
+ImageButton.MouseButton1Down:Connect(function()
+    game:GetService("VirtualInputManager"):SendKeyEvent(true, Enum.KeyCode.End, false, game)
+end)
+
+local Fluent = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"))()
+repeat wait() until game:IsLoaded()
+local Window = Fluent:CreateWindow({
+    Title = "benv1.20 Tổng Hợp",
+    SubTitle = "Blox Fruit",
+    TabWidth = 157,
+    Size = UDim2.fromOffset(450, 300),
+    Acrylic = true,
+    Theme = "Amethyst",
+    MinimizeKey = Enum.KeyCode.End
+})
+local Tabs = {
+        Main0=Window:AddTab({ Title="Thông Tin" }),
+        Main1=Window:AddTab({ Title="Script Farm" 
+        Main2=Window:AddTab({ Title="tìm sever " }),
+     
+}
+    Tabs.Main0:AddButton({
+    Title = "facebook ",
+    Description = "ben Nguyễn tình",
+    Callback = function()
+        setclipboard("https://www.facebook.com/share/17SS7xizbH/ ")
+    end
+})
+
+     Tabs.Main0:AddButton({
+     Title = " weplay ",
+      Description = " ben script ",
+      Calllback = function()
+           setclipboard("benhackbukpkimbkendo") 
+       end
+ })
+ 
+ AddButton(Tab1o, {
+     Name = "redzhub omg",
+    Callback = function()
+	  loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/20f318386e3fbf069ee3fa797cfc9f34.lua"))()
+  end
+})
+
+AddButton(Tab1o, {
+     Name = "đạt thgv1",
+    Callback = function()
+    getgenv().Team = "Marines"
+getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/DatThg/refs/heads/main/DatThgV1"))()
+  end
+  })
+
+AddButton(Tab1o, {
+     Name = "đạt thg v2",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/DatThg/refs/heads/main/DatThgV2Vn"))()
+  end
+  }) 
+  
+  AddButton(Tab1o, {
+     Name = "đạt thg v3 tng anh",
+    Callback = function()
+getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/DatThg/refs/heads/main/DatThgV3Eng"))()
+  end
+  }) 
+  
+  AddButton(Tab1o, {
+     Name = "đạt thg v4",
+    Callback = function()
+   getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://github.com/LuaCrack/DatThg/raw/refs/heads/main/DatThgVnV4"))() 
+  end
+  }) 
+  
+  AddButton(Tab1o, {
+     Name = "quantum",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
+  end
+  })
+
+AddButton(Tab1o, {
+     Name = "min gaming",
+    Callback = function()
+getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://github.com/LuaCrack/Min/raw/refs/heads/main/MinVnV5"))()
+  end
+  }) 
+
+AddButton(Tab1o, {
+     Name = "god",
+    Callback = function()
+repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+loadstring(game:HttpGet("https://raw.githubusercontent.com/shinichi-dz/phucshinsayhi/refs/heads/main/Loader.lua"))()
+  end
+  })  
+  
+  AddButton(Tab1o, {
+     Name = "redz hub 2",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/luraobermeyer-jpg/redzhub/refs/heads/main/redzhub.lua.txt"))()
+  end
+  }) 
+  
+  AddButton(Tab2o, {
+     Name = "kaitun teddy",
+    Callback = function()
+loadstring(game:HttpGet("https://pastefy.app/fadV8ldd/raw"))()
+  end
+  }) 
+  
+  AddButton(Tab2o, {
+     Name = "kaitun 2",
+    Callback = function()
+Config = {
+Team = "Pirates",
+Configuration = {
+HopWhenIdle = true,
+AutoHop = true,
+AutoHopDelay = 60 * 60,
+FpsBoost = false,
+BlackScreen = true
+},
+Items = {
+-- Melees
+AutoFullyMelees = true,
+-- Swords
+Saber = true,
+CursedDualKatana = false,
+-- Guns
+SoulGuitar = false,
+-- Upgrades
+RaceV2 = true
+},
+Settings = {
+StayInSea2UntilHaveDarkFragments = false
+}
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/hhl29042008-ops/script/refs/heads/main/cac"))()
+  end
+  }) 
+  
+  AddButton(Tab3o, {
+     Name = "meo",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/anuragaming1/Meow_gaming/refs/heads/main/Servervip.lua.txt"))()
+  end
+  }) 
+  
+  AddButton(Tab1o, {
+     Name = "zis",
+    Callback = function()
+getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/Zis/refs/heads/main/ZisBVn"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "trẩu v4",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/traurobloxdeptrai/traukhoaito/refs/heads/main/traurobloxredzv4.lua"))()
+  end
+  }) 
+  
+  AddButton(Tab1o, {
+     Name = "fakekuri ",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/fakekuri/Okhubhere/refs/heads/main/MainBloxFruit.lua"))()
+  end
+  }) 
+  
+  AddButton(Tab1o, {
+     Name = "xeter v4",
+    Callback = function()
+getgenv().Version = "V4"
+getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TlDinhKhoi/Xeter/refs/heads/main/Main.lua"))()
+  end
+  }) 
+  
+  AddButton(Tab1o, {
+     Name = "rubuv5",
+    Callback = function()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Bubu2k/Rubutv/refs/heads/main/rubuhubv5.lua"))()
+  end
+  }) 
+  
+ p
